@@ -1,3 +1,3 @@
 # Hello
 first repository 
-print ("this is the fist code chris has wrint")
+i love what am doing
